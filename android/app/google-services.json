@@ -1,0 +1,49 @@
+{
+  "project_info": {
+    "project_number": "659501196231",
+    "firebase_url": "https://flutterlogin-8fc2c.firebaseio.com",
+    "project_id": "flutterlogin-8fc2c",
+    "storage_bucket": "flutterlogin-8fc2c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659501196231:android:391fb4b97bbfbe78066fe2",
+        "android_client_info": {
+          "package_name": "com.example.firebaseauth_api_integration"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtHOcBFIsckTawTP6XNqjxk1TxcQUVuWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:659501196231:android:23cafe7fecc3f926066fe2",
+        "android_client_info": {
+          "package_name": "testlogin.firebaselogin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtHOcBFIsckTawTP6XNqjxk1TxcQUVuWk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
